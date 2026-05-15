@@ -11,12 +11,12 @@ o	Analyze Songs by Album Type (single, album, compilation).
 o	View Distinct Songs and Avg Popularity by Year.
 o	Trend analysis of Avg Popularity & Distinct Songs by Month.
 o	Highlight Top Songs & Top Artists by Popularity.
-2.	Artist Page
+2.	Artist Page - https://github.com/a12551/Spotify-Dashboard-/blob/main/pg2.png
 o	Show Top Artists by Popularity.
 o	Compare Tracks per Album and Songs by Artist.
 o	Provide drill-down to artist-level data (songs, release date, avg popularity, avg position, duration).
 o	Support identifying artists with consistent hits and #1 positions.
-3.	Songs Page
+3.	Songs Page - https://github.com/a12551/Spotify-Dashboard-/blob/main/pg3.png
 o	Rank Top Songs by Popularity.
 o	Show Tracks per Song (Album/Single distribution).
 o	Compare Songs by Song Count.
