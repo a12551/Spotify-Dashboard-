@@ -4,7 +4,7 @@ Spotify Analytics Dashboard | Power BI Project
 📌 Business Requirement
 Spotify stakeholders (music analysts, playlist managers, and marketing teams) need a consolidated dashboard to monitor song and artist performance across different dimensions.
 Based on the screens provided, the business requires:
-1.	Overview Page
+1.	Overview Page - https://github.com/a12551/Spotify-Dashboard-/blob/main/pg1.png
 o	Track KPIs like Total Songs, Distinct Artists, Average Popularity, Avg Duration.
 o	Compare Explicit vs Non-Explicit Songs and see their share.
 o	Analyze Songs by Album Type (single, album, compilation).
